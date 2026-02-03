@@ -1,0 +1,311 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+.home {
+  height: 800px;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  animation: slideShow 6s infinite;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes slideShow {
+  0% {
+    background-image: url("./photo-2/slide-2.png");
+  }
+  33% {
+    background-image: url("./photo-2/slide-4.png");
+  }
+  66% {
+    background-image: url("./photo-2/slide-1.png");
+  }
+  100% {
+    background-image: url("./photo-2/slide-2.png");
+  }
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1vw 5vw;
+}
+.logo h1 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+}
+.navigation ul {
+  list-style: none;
+  display: flex;
+}
+.navigation ul li {
+  margin-left: 70px;
+}
+.navigation ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.navigation ul li a:hover {
+  color: #ffffff;
+}
+.text {
+  text-align: center;
+  margin-top: 250px;
+}
+.text h1 {
+  font-style: italic;
+  font-size: 48px;
+  color: #ffffff;
+}
+.text p {
+  font-size: 20px;
+  color: #ffffff;
+}
+.first-main {
+  margin-top: 50px;
+  padding: 1vw 5vw;
+}
+.main h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 35px;
+  color: rgb(82, 82, 82);
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.content-1 {
+  background: url(./photo-2/bird.png);
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  margin-left: 30px;
+}
+.content-1 h1 {
+  color: #ffffff;
+}
+.two-content {
+  margin-right: 30px;
+}
+.content-2 {
+  background: url(./photo-2/bridge.png);
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+.content-3 {
+  margin-top: 20px;
+  background: url(./photo-2/flower.png);
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+.content-2 h1 {
+  color: #ffffff;
+}
+.content-3 h1 {
+  color: #ffffff;
+}
+
+.second-main {
+  margin-top: 150px;
+  background: url(./photo-2/poems.png);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 220px;
+}
+.mini-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text-3 h1 {
+  margin-top: 70px;
+}
+.btns {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.btn {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: rgb(7, 36, 3);
+  color: rgb(255, 255, 255);
+  font-size: 13px;
+}
+.btn:hover {
+  transition: 0.9s;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+.end-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 500px;
+  margin-top: 10px;
+  padding: 1vw 8vw;
+}
+.left a {
+  color: rgb(17, 11, 213);
+  font-size: 27px;
+}
+.left h1 {
+  margin-top: 40px;
+  font-family: "poppins";
+  line-height: 1;
+  color: rgb(118, 118, 118);
+}
+.left p {
+  margin-top: 40px;
+  font-size: 20px;
+  color: rgb(118, 118, 118);
+}
+.card-1 {
+  border: 1px solid grey;
+  background-color: #ffffff;
+  padding: 50px 30px;
+  border-radius: 10px;
+}
+.card-2 {
+  border: 1px solid grey;
+  background-color: #ffffff;
+  padding: 50px 30px;
+  border-radius: 10px;
+}
+.on h1 {
+  display: flex;
+  justify-content: center;
+  margin: -10px;
+}
+.main-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+.p {
+  display: flex;
+  justify-content: center;
+  color: rgb(148, 148, 148);
+}
+.center {
+  margin-top: 20px;
+}
+.center p {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  margin: 5px;
+}
+.box-1 {
+  border-top: 2px solid rgb(142, 157, 235);
+  border-bottom: 2px solid rgb(142, 157, 235);
+}
+.box-2 {
+  border-bottom: 2px solid rgb(142, 157, 235);
+}
+.box-3 {
+  border-bottom: 2px solid rgb(142, 157, 235);
+}
+
+#btn {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#btn-in {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 7px;
+  background-color: rgb(98, 98, 215);
+  color: #ffffff;
+}
+.card-1:hover {
+  color: #ffffff;
+  transition: 0.9s;
+  background-color: rgb(110, 110, 248);
+}
+.card-2:hover {
+  color: #ffffff;
+  transition: 0.9s;
+  background-color: rgb(88, 88, 216);
+}
+
+footer .footers {
+  margin-top: 100px;
+  background-color: rgb(98, 98, 215);
+  height: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1vw 9vw;
+}
+.footers h1 {
+  color: #ffffff;
+  font-size: 24px;
+}
+.footers p {
+  color: #ffffff;
+  font-size: 16px;
+}
+input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+input:focus {
+  outline: none;
+}
+input::placeholder {
+  color: #999;
+}
+.input button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 253);
+  font-weight: bold;
+}
+.input button:hover {
+  transition: 0.8s;
+  cursor: pointer;
+  background-color: rgb(242, 241, 241);
+}
